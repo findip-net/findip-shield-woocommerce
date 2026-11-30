@@ -1,5 +1,13 @@
 # FindIP Shield for WooCommerce
 
+> **Retired (2026-11-30). This repository is archived and gets no updates.**
+> WooCommerce stores install FindIP Shield with the
+> [FindIP Shield WordPress plugin](https://wordpress.org/plugins/findip-shield/),
+> which covers WooCommerce checkouts and supports form protection. This plugin
+> pins Shield SDK 1.0.8 and cannot protect forms. To switch, keep your public
+> key, remove this plugin, install the WordPress plugin and paste the same key.
+> See [Shield for WooCommerce](https://www.findip.net/docs/shield/woocommerce).
+
 Official WooCommerce integration for [FindIP Shield](https://www.findip.net/shield/overview), maintained by FindIP at [info@findip.net](mailto:info@findip.net).
 
 The installable plugin is in [`findip-shield-for-woocommerce/`](findip-shield-for-woocommerce/). It adds consent-aware visitor risk signals to WooCommerce storefront activity without transmitting customer, product, cart, order, or payment identifiers.
